@@ -20,7 +20,9 @@ control, and profile-based gesture mapping.
 ### Install
 
 ```bash
+git clone https://github.com/codingchamp74-arch/VisionAssist
 python -m pip install -r requirements.txt
+python main.py
 ```
 
 ### Download the MediaPipe model (required, ~7.5 MB)
